@@ -63,6 +63,27 @@ Or use `reproduce_analysis('all')`. The full refit includes 2,200 original boots
 
 The data use the dog's viewpoint for signed choice and target direction. Recorded trial chronology is used within dog–modality cells only; missing choices break history and no cross-modality ordering is assumed. Correctness is not an independently manipulated reward. The scheduled-break sensitivity reset additionally excludes transitions across trials 10/11 and 20/21. Known-dog folds and chronological one-step prediction are different evaluation schemes and must not be pooled.
 
-## Release / citation
+## License
 
-The final article DOI, repository URL and code/data licences are not assigned here. The authors should choose separate appropriate code and data licences, confirm permission to publish the individual-level covariates, and archive the accepted version (e.g. via Zenodo). Until then this package should remain private. Cite the eventual published paper and repository release DOI. No claim of an exact fresh numerical reproduction is made before the MATLAB run is completed.
+The MATLAB analysis code and Python verification tools are released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Christoph D. Dahl.
+
+The accompanying behavioural data, numerical results and figures are subject to separate licensing terms.
+A Creative Commons Attribution 4.0 International (CC BY 4.0) licence is intended, subject to approval
+by the authors and confirmation of the applicable ethical and data-sharing requirements.
+
+## Release and citation
+
+This repository accompanies the manuscript:
+
+Mugleston, J. D., Huang, S.-M., & Dahl, C. D.
+Beyond the current stimulus: Choice history and spatial preferences in quantity discrimination in dogs.
+
+The article DOI and permanent repository release DOI will be added once available. The final version of this repository will be archived through Zenodo.
+
+When using the data or code, please cite both the associated publication and the archived repository release.
+
+The repository includes the numerical reference results underlying the manuscript. Independent numerical reproduction through the standalone MATLAB pipeline remains to be verified.
+
+
