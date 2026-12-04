@@ -1,0 +1,5 @@
+Label,Reference,Alternative,Estimate,Lower,Upper
+Target runs,H2_ChoiceTarget,H_TargetRunOnly,-0.00123634674732,-0.00336783060315,0.00102817605518
+Both run types,H2_ChoiceTarget,H_Runs,0.0105752610213,0.00275069554509,0.0196788251454
+Choice runs,H2_ChoiceTarget,H_ChoiceRunOnly,0.0122863428317,0.00453878700863,0.0213040640102
+Choice runs + bait control,I_Immediate,I_Base,0.0127570708716,0.00444217675812,0.0224949340659

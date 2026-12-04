@@ -1,0 +1,21 @@
+\documentclass[tikz,border=1pt]{standalone}
+\begin{document}
+\begin{tikzpicture}[font=\small,>=stealth,
+  block/.style={draw,rounded corners=2pt,align=center,minimum height=10mm,text width=30mm,inner sep=3pt},
+  core/.style={block,text width=53mm,fill=black!5},
+  arr/.style={->,line width=.55pt},hyp/.style={->,densely dashed,line width=.7pt}]
+\node[block] (x) at (-4,0) {Current quantity\\information};
+\node[block] (b) at (0,0) {Persistent spatial\\preference};
+\node[block,fill=black!7] (h) at (4,0) {Internal history\\state $h_t$};
+\node[core] (d) at (0,-1.8) {Decision process\\Integration of influences};
+\node[block,text width=37mm] (a) at (0,-3.3) {Left / right choice $c_t$};
+\node[block,text width=37mm] (r) at (0,-4.7) {Reward / no reward};
+\draw[arr] (x.south) -- ++(0,-.25) -| ([xshift=-16mm]d.north);
+\draw[arr] (b) -- (d);
+\draw[arr] ([xshift=-7mm]h.south) -- ++(0,-.25) -| ([xshift=16mm]d.north);
+\draw[arr] (d) -- (a);
+\draw[arr] (a) -- (r);
+\draw[hyp] (a.east) -- (4,-3.3) -- node[midway,right,font=\footnotesize,rotate=90,anchor=south]{Choice feedback} ([yshift=-6mm]h.south) -- (h.south);
+\draw[hyp] (r.east) -- (6,-4.7) -- node[midway,font=\footnotesize,rotate=90,anchor=north]{Possible outcome feedback} (6,-.2) -- ([yshift=-2mm]h.east);
+\end{tikzpicture}
+\end{document}

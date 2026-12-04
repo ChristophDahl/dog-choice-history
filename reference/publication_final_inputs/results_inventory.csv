@@ -1,0 +1,116 @@
+Section,Estimand,Estimate,Lower,Upper,N,IntervalType,Source,Model,Placement
+Observed accuracy,Aud,0.587121212121,,,528,none: trial weighted,new.zip:01_trials.csv,,Main
+Observed left choices,Aud,0.530303030303,,,528,none: trial weighted,new.zip:01_trials.csv,,Main
+Observed accuracy,AudVis,0.571612903226,,,775,none: trial weighted,new.zip:01_trials.csv,,Main
+Observed left choices,AudVis,0.61935483871,,,775,none: trial weighted,new.zip:01_trials.csv,,Main
+Observed accuracy,Vis,0.601960784314,,,510,none: trial weighted,new.zip:01_trials.csv,,Main
+Observed left choices,Vis,0.478431372549,,,510,none: trial weighted,new.zip:01_trials.csv,,Main
+Original parameter uncertainty,EqualRatioSignal_Vis,0.162984803102,-0.483043859508,0.821910758025,200,dog bootstrap refits,new.zip:04_intervals.csv,Combined,Main
+Original parameter uncertainty,EqualRatioSignal_Aud,0.571814376045,0.264475699491,0.901807351332,200,dog bootstrap refits,new.zip:04_intervals.csv,Combined,Main
+Original parameter uncertainty,EqualRatioSignal_AudVis,0.24013571714,-0.273798070444,0.666825694589,200,dog bootstrap refits,new.zip:04_intervals.csv,Combined,Main
+Original parameter uncertainty,Target_Vis,0.449804426725,0.23316913284,0.675569045613,200,dog bootstrap refits,new.zip:04_intervals.csv,Target,Main
+Original parameter uncertainty,Target_Aud,0.415935602746,0.281936279142,0.55798185441,200,dog bootstrap refits,new.zip:04_intervals.csv,Target,Main
+Original parameter uncertainty,Target_AudVis,0.33914753305,0.170456991339,0.493385733865,200,dog bootstrap refits,new.zip:04_intervals.csv,Target,Main
+Original parameter uncertainty,B_Vis,-0.0830264371095,-0.41209651678,0.206306985901,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,W_Vis,0.395244394224,0.19361910764,0.606213243299,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,W_Aud_minus_Vis,-0.0752609733569,-0.331971018516,0.129359506848,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,W_AudVis_minus_Vis,-0.0344087420811,-0.256809166335,0.226522950163,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,B_Aud_minus_Vis,0.23868644996,-0.337112527255,0.73058840194,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,B_AudVis_minus_Vis,0.602008464222,0.237403051914,1.00174074877,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,BiasDifference_Aud_minus_Vis,0.23868644996,-0.337112527255,0.73058840194,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,SensitivityDifference_Aud_minus_Vis,-0.0752609733569,-0.331971018516,0.129359506848,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Vis,0.602008464222,0.237403051914,1.00174074877,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Vis,-0.0344087420811,-0.256809166335,0.226522950163,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Aud,0.363322014262,-0.19354419467,1.00362762481,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Aud,0.0408522312758,-0.166107058787,0.201410753847,200,dog bootstrap refits,new.zip:04_intervals.csv,Q3_all,Main
+Original parameter uncertainty,B_Vis,0.11477219075,-0.148173592693,0.438193008965,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,W_Vis,0.498578821858,0.31214917567,0.738536032963,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,W_Aud_minus_Vis,-0.188577820768,-0.428759723235,0.0404157250744,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,B_Aud_minus_Vis,0.233883790797,-0.443083944687,0.639099059793,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,BiasDifference_Aud_minus_Vis,0.233883790797,-0.443083944687,0.639099059793,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,SensitivityDifference_Aud_minus_Vis,-0.188577820768,-0.428759723235,0.0404157250744,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_Aud,Main
+Original parameter uncertainty,B_Vis,0.0878900599581,-0.167736062104,0.429740580441,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,W_Vis,0.359436290054,0.125867682576,0.605943875851,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,W_AudVis_minus_Vis,-0.0936242317886,-0.365839364007,0.159988563934,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,B_AudVis_minus_Vis,0.256649279564,-0.255777642977,0.630777351277,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Vis,0.256649279564,-0.255777642977,0.630777351277,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Vis,-0.0936242317886,-0.365839364007,0.159988563934,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Vis_AudVis,Main
+Original parameter uncertainty,B_Aud,0.238071841099,-0.460405797009,0.763263830755,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,W_Aud,0.36577687653,0.214870341777,0.519676952603,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,W_AudVis_minus_Aud,0.000446368069385,-0.175656646302,0.18255068252,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,B_AudVis_minus_Aud,0.039364967875,-0.626130932838,0.757449310663,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Aud,0.039364967875,-0.626130932838,0.757449310663,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Aud,0.000446368069384,-0.175656646302,0.18255068252,200,dog bootstrap refits,new.zip:04_intervals.csv,Matched_Aud_AudVis,Main
+Original parameter uncertainty,B_Vis,0.125856979537,-0.177462169969,0.474602157911,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,W_Vis,0.440128310588,0.221905728243,0.634194533099,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,W_Aud_minus_Vis,-0.128035215407,-0.36634787925,0.0745013750821,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,W_AudVis_minus_Vis,-0.18503563878,-0.447164932635,0.0476054753705,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,B_Aud_minus_Vis,0.234386904592,-0.449091084613,0.783843769153,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,B_AudVis_minus_Vis,0.220383538471,-0.298099702301,0.647914942546,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,BiasDifference_Aud_minus_Vis,0.234386904592,-0.449091084613,0.783843769153,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,SensitivityDifference_Aud_minus_Vis,-0.128035215407,-0.36634787925,0.0745013750821,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Vis,0.220383538471,-0.298099702301,0.647914942546,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Vis,-0.18503563878,-0.447164932635,0.0476054753705,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,BiasDifference_AudVis_minus_Aud,-0.0140033661203,-0.759207152233,0.831122026463,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Original parameter uncertainty,SensitivityDifference_AudVis_minus_Aud,-0.0570004233733,-0.279756554718,0.17086861133,200,dog bootstrap refits,new.zip:04_intervals.csv,Complete_three,Main
+Evidence prediction,LogRatio,-0.000915343950124,-0.00502447325355,0.00373713765884,5000,paired dog score bootstrap,new.zip:07_cv_paired_intervals.csv,Target,Main
+Evidence prediction,AbsDifference,0.000165404726317,-0.0030771729002,0.0034085949047,5000,paired dog score bootstrap,new.zip:07_cv_paired_intervals.csv,Target,Main
+Evidence prediction,Combined,-0.004460083717,-0.00810082632945,-0.000718298571956,5000,paired dog score bootstrap,new.zip:07_cv_paired_intervals.csv,Target,Main
+Equal ratio,All,0.0337301587302,-0.0376984126984,0.103174603175,5000,dog bootstrap descriptive,new.zip:09_equal_ratio_paired_intervals.csv,2v4 minus 1v2,Main
+Equal ratio,Vis,0.0196078431373,-0.137254901961,0.186274509804,5000,dog bootstrap descriptive,new.zip:09_equal_ratio_paired_intervals.csv,2v4 minus 1v2,Main
+Equal ratio,Aud,0.115740740741,0.0461805555556,0.185185185185,5000,dog bootstrap descriptive,new.zip:09_equal_ratio_paired_intervals.csv,2v4 minus 1v2,Main
+Equal ratio,AudVis,0.0576923076923,-0.0384615384615,0.160256410256,5000,dog bootstrap descriptive,new.zip:09_equal_ratio_paired_intervals.csv,2v4 minus 1v2,Main
+Stage 2 parameter,AdditionalChoiceRun,0.0875711272872,0.0172802258453,0.140791193705,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_Runs,Main
+Stage 2 parameter,AdditionalTargetRun,-0.0511796786329,-0.253623095892,0.180961849562,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_Runs,Main
+Stage 2 parameter,AdditionalChoiceRun,0.087082005882,0.0173263993312,0.139653703424,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_ChoiceRunOnly,Main
+Stage 2 parameter,AdditionalChoiceRun,0.0887439547846,0.0155772963461,0.143954060026,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Stage 2 parameter,FirstBaitSide_Vis,-0.576169571738,-0.75766720846,-0.411254363951,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Stage 2 parameter,FirstBaitSide_Aud,0.0837115476926,-0.215866389869,0.368782836488,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Stage 2 parameter,FirstBaitSide_AudVis,-0.0729027270297,-0.320861231369,0.186005646101,200,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Stage 2 parameter,Brachy_Sensitivity,-0.0730407935617,-0.609807152242,0.627514452837,198,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,M_Head,Supplement
+Stage 2 parameter,Dolicho_Sensitivity,-0.301838474315,-0.604308288762,0.0454564745939,198,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,M_Head,Supplement
+Stage 2 parameter,BrachyAV_Sensitivity,0.171880102088,-0.489730033281,0.858464755439,197,dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,M_BrachyAV,Supplement
+Paired spatial parameter reduction,AV spatial intercept,0.103532718056,0.0354321515459,0.167962724513,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H_Runs,Main
+Paired spatial parameter reduction,AV spatial intercept,0.0591618779446,0.00976934212506,0.103815514829,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget minus H_Runs,Main
+Paired spatial parameter reduction,AV spatial intercept,0.0443708401117,0.0165512178193,0.0884967310919,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H2_ChoiceTarget,Main
+Paired spatial parameter reduction,Dog SD,0.0760806464081,0.0234886970502,0.139289844355,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H_Runs,Main
+Paired spatial parameter reduction,Dog SD,0.0400138751687,0.00405414643255,0.0716395631531,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget minus H_Runs,Main
+Paired spatial parameter reduction,Dog SD,0.0360667712394,0.00973539578324,0.0697296575992,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H2_ChoiceTarget,Main
+Paired spatial parameter reduction,Dog-modality SD,0.175833654701,0.0708003908113,0.278436832238,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H_Runs,Main
+Paired spatial parameter reduction,Dog-modality SD,0.106688473588,0.0188951921125,0.1887801045,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget minus H_Runs,Main
+Paired spatial parameter reduction,Dog-modality SD,0.0691451811131,0.028599553185,0.118161858674,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,E_Target minus H2_ChoiceTarget,Main
+Correctness contrast,Correct,0.0790707913864,-0.0563411191213,0.259166688652,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget,Main
+Correctness contrast,Incorrect,0.316406054805,0.17233111483,0.464613574278,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget,Main
+Correctness contrast,Incorrect minus correct,0.237335263419,0.0521745260333,0.385330454251,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H2_ChoiceTarget,Main
+Correctness contrast,Correct,-0.01307000262,-0.152004490341,0.150964513146,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_ChoiceRunOnly,Main
+Correctness contrast,Incorrect,0.20854523663,0.073429162616,0.348020940424,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_ChoiceRunOnly,Main
+Correctness contrast,Incorrect minus correct,0.22161523925,0.0267082450135,0.384665395102,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_ChoiceRunOnly,Main
+Correctness contrast,Correct,-0.00282958883382,-0.139461187168,0.157111307361,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_Runs,Main
+Correctness contrast,Incorrect,0.19482632281,0.0591792302079,0.354413985171,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_Runs,Main
+Correctness contrast,Incorrect minus correct,0.197655911644,0.00361409525838,0.367021583672,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_Runs,Main
+Correctness contrast,Correct,0.0264059345654,-0.113474355505,0.199663845424,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Correctness contrast,Incorrect,0.21624834714,0.0917002044031,0.372916600445,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Correctness contrast,Incorrect minus correct,0.189842412575,-0.0167585492659,0.381966291587,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Correctness contrast,Correct,0.138830610373,-0.0135986098187,0.323066653929,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_DualDecay60,Main
+Correctness contrast,Incorrect,0.34902533941,0.204875930851,0.458390200895,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_DualDecay60,Main
+Correctness contrast,Incorrect minus correct,0.210194729037,-0.0383460423757,0.404718487289,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,H_DualDecay60,Main
+Baiting contrast,Visual minus Aud,-0.659881119431,-0.975859060226,-0.361792761818,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Baiting contrast,Visual minus AudVis,-0.503266844709,-0.794143890274,-0.261200405389,200,paired dog bootstrap refits,bootstrap(1).zip:01_parameter_draws.csv,Bait_Runs,Main
+Run descriptives,"Run 1 (4=4+), target opposes=0",0.621875,,,320,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 1 (4=4+), target opposes=1",0.436363636364,,,440,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 2 (4=4+), target opposes=0",0.652941176471,,,170,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 2 (4=4+), target opposes=1",0.392344497608,,,209,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 3 (4=4+), target opposes=0",0.6875,,,96,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 3 (4=4+), target opposes=1",0.648936170213,,,94,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 4 (4=4+), target opposes=0",0.838383838384,,,198,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Run descriptives,"Run 4 (4=4+), target opposes=1",0.657777777778,,,225,none: trial-weighted,hist.zip:01_run_bins.csv,,Main
+Chronological prediction,Target runs,-0.00123634674732,-0.00336783060315,0.00102817605518,5000,paired dog score bootstrap,ext.zip:dogs35_trials1813_q9_33_bait1/03_paired_score_differences.csv,H2_ChoiceTarget vs H_TargetRunOnly,Main
+Chronological prediction,Both run types,0.0105752610213,0.00275069554509,0.0196788251454,5000,paired dog score bootstrap,ext.zip:dogs35_trials1813_q9_33_bait1/03_paired_score_differences.csv,H2_ChoiceTarget vs H_Runs,Main
+Chronological prediction,Choice runs,0.0122863428317,0.00453878700863,0.0213040640102,5000,paired dog score bootstrap,ext.zip:dogs35_trials1813_q9_33_bait1/03_paired_score_differences.csv,H2_ChoiceTarget vs H_ChoiceRunOnly,Main
+Chronological prediction,Choice runs + bait control,0.0127570708716,0.00444217675812,0.0224949340659,5000,paired dog score bootstrap,hist.zip:03_paired_score_differences.csv,I_Immediate vs I_Base,Main
+Chronological prediction,Bait-adjusted extended vs static,0.0210307716997,0.00744212619234,0.0358372004538,5000,paired dog score bootstrap,hist.zip:03_paired_score_differences.csv,I_Static vs I_Base,Main
+Hierarchical recovery,Static Free,-0.00534568592341,-0.0215374455189,0.00318260499176,100,central 95% simulation range,hier.zip:Static/03_summary.csv,Free,Main
+Hierarchical recovery,StaticMid Free,-0.00560009499528,-0.0227182848865,0.00386852300725,100,central 95% simulation range,hier.zip:StaticMid/03_summary.csv,Free,Main
+Hierarchical recovery,StaticHigh Free,-0.00553844906004,-0.0206500752969,0.00614210213539,100,central 95% simulation range,hier.zip:StaticHigh/03_summary.csv,Free,Main
+Hierarchical recovery,StaticHigh Fixed,0.00544668388986,-0.008737762028,0.0207093187912,100,central 95% simulation range,hier.zip:StaticHigh/03_summary.csv,Fixed,Supplement
+Hierarchical recovery,Runs Free,0.0157795592223,0.000717480096267,0.0356657713394,100,central 95% simulation range,hier.zip:Runs/03_summary.csv,Free,Main
