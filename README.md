@@ -1,6 +1,6 @@
 # Choice history and spatial preferences in quantity discrimination in dogs
 
-Reproduction package for the study *Beyond the current stimulus: Choice history and spatial preferences in quantity discrimination in dogs*, by Jennifer D. Mugleston, Shin-Miau Huang and Christoph D. Dahl (author list to be confirmed against the accepted manuscript).
+Reproduction package for the study *Beyond the current stimulus: Choice history and spatial preferences in quantity discrimination in dogs*, by Jennifer D. Mugleston, Shin-Miau Huang and Christoph D. Dahl.
 
 **Status: release candidate, pending author approval and clean MATLAB execution.** No connection to the original MATLAB suite or local drive is required. This repository contains the frozen, pseudonymised trial data, the original model-fitting implementation and reference numerical exports, including the scheduled-break analysis. It does not contain the unpublished agent-based follow-up project. Do not publish until the data-sharing and metadata permissions and the final manuscript are confirmed. The original study workspace remains untouched.
 
