@@ -65,25 +65,36 @@ The data use the dog's viewpoint for signed choice and target direction. Recorde
 
 ## License
 
-The MATLAB analysis code and Python verification tools are released under the [MIT License](LICENSE).
+The MATLAB analysis code and Python verification tools
+are released under the [MIT License](LICENSE).
 
 Copyright (c) 2026 Christoph D. Dahl.
 
-The accompanying behavioural data, numerical results and figures are subject to separate licensing terms.
-A Creative Commons Attribution 4.0 International (CC BY 4.0) licence is intended, subject to approval
-by the authors and confirmation of the applicable ethical and data-sharing requirements.
+The accompanying behavioural data, numerical results
+and figures are subject to separate licensing terms.
+A Creative Commons Attribution 4.0 International
+(CC BY 4.0) licence is intended, subject to approval
+by the authors and confirmation of the applicable
+ethical and data-sharing requirements.
 
 ## Release and citation
 
 This repository accompanies the manuscript:
 
 Mugleston, J. D., Huang, S.-M., & Dahl, C. D.
-Beyond the current stimulus: Choice history and spatial preferences in quantity discrimination in dogs.
+Beyond the current stimulus: Choice history and spatial
+preferences in quantity discrimination in dogs.
 
-The article DOI and permanent repository release DOI will be added once available. The final version of this repository will be archived through Zenodo.
+The article DOI and permanent repository release DOI
+will be added once available. The final version of this
+repository will be archived through Zenodo.
 
-When using the data or code, please cite both the associated publication and the archived repository release.
+When using the data or code, please cite both the
+associated publication and the archived repository release.
 
-The repository includes the numerical reference results underlying the manuscript. Independent numerical reproduction through the standalone MATLAB pipeline remains to be verified.
+The repository includes the numerical reference results
+underlying the manuscript. Independent numerical
+reproduction through the standalone MATLAB pipeline
+remains to be verified.
 
 
