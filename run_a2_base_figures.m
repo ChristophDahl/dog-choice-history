@@ -91,8 +91,8 @@ for j=1:2
     if j==1,lg3=lg;end
     if j==1,ylab(ax(j),'Spatial bias (log odds)',S);else,ylab(ax(j),'Sensitivity at 2:1 (log odds)',S);end
 end
-% One shared legend in a dedicated band above both panels.
-legendband(ax,lg3,.54);
+% One shared legend in a dedicated band below both panels.
+legendband(ax,lg3,.50);
 savefigs(f,out,'fig03',S);
 % Export plotted model estimates and interval availability for caption updates.
 fid=fopen(fullfile(out,'figure_notes.txt'),'w');assert(fid>=0);cl=onCleanup(@()fclose(fid));
@@ -158,25 +158,31 @@ end
 end
 
 function legendband(ax,lg,centerX)
-% Place a horizontal legend in figure coordinates, outside both data axes.
-% Explicit positions avoid the unequal axis heights caused by northoutside.
+% Shared legend below both panels, clear of tick and axis labels.
 lg.Units='normalized';
+for k=1:numel(ax), ax(k).Units='normalized'; end
 drawnow;
 p=lg.Position;
-% Fit the natural legend extent inside the figure, with edge margins.
 p(1)=max(.015,min(centerX-p(3)/2,.985-p(3)));
-p(2)=.97-p(4);
+p(2)=.025;
 lg.Position=p;
-% Reserve headroom for both uppercase panel labels (see savefigs).
-% Keep the original horizontal positions and bottom margins.
-panelTop=min(.80,p(2)-.095);
+drawnow;
+% Account for the deepest x-axis decoration on either panel.
+inset=0;
+for k=1:numel(ax)
+    ti=ax(k).TightInset;
+    inset=max(inset,ti(2));
+end
+bottom=max(.22,p(2)+p(4)+inset+.025);
 for k=1:numel(ax)
     q=ax(k).Position;
-    q(4)=panelTop-q(2);
+    top=q(2)+q(4);
+    q(2)=bottom;
+    q(4)=top-bottom;
+    assert(q(4)>0,'Insufficient vertical space for bottom legend.');
     ax(k).Position=q;
 end
 drawnow;
-% Retain the chosen legend position after the axes have been resized.
 lg.Position=p;
 end
 
@@ -184,7 +190,7 @@ function savefigs(f,out,name,S)
 a=findobj(f,'Type','axes');a=flipud(a(:));
 % Label after position adjustments; figure-level annotations avoid data overlap.
 for j=1:numel(a)
- p=a(j).Position; annotation(f,'textbox',[p(1)-.055 p(2)+p(4)+.015 .045 .065],'String',char('A'+j-1),'FontName',S.Font,'FontSize',S.Panel,'FontWeight','bold','LineStyle','none','Margin',0,'FitBoxToText','off');
+ p=a(j).Position; annotation(f,'textbox',[p(1)-.055 p(2)+p(4)+.015 .045 .065],'String',char('a'+j-1),'FontName',S.Font,'FontSize',S.Panel,'FontWeight','bold','LineStyle','none','Margin',0,'FitBoxToText','off');
 end
 drawnow; set(f,'PaperUnits','centimeters','PaperSize',[S.Width S.Height],'PaperPosition',[0 0 S.Width S.Height],'PaperPositionMode','manual');
 base=fullfile(out,name);

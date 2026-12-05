@@ -29,9 +29,12 @@ xlim(a(1),[.7 4.3]);ylim(a(1),[.25 .95]);xticks(a(1),1:4);xticklabels(a(1),{'1',
 plot(a(1),[.7 4.3],[.5 .5],'--','Color',S.Ref,'HandleVisibility','off');
 xlabel(a(1),'Length of preceding choice run'); ylabel(a(1),'Response repetition (proportion)');
 lg=legend(a(1),h,{'Target agrees','Target opposes'},'Orientation','horizontal','Box','off','FontSize',8,'Interpreter','none','AutoUpdate','off');
-placelegend(lg,.28,.975); set(a(1),'Position',[.10 .19 .36 .65]);
+lg.Units='normalized';drawnow;p=lg.Position;
+p(1)=max(.015,min(.985-p(3),.28-p(3)/2));p(2)=.975-p(4);lg.Position=p;
+set(a(1),'Position',[.10 .19 .36 .65]);
 forest(a(2),1000*C.Estimate,1000*C.Lower,1000*C.Upper,{'Target runs','Both run types','Choice runs','Choice runs (bait adj.)'},S);
 xlabel(a(2),'Log-loss reduction (\times10^{-3})');
+for j=1:numel(a), a(j).XLabel.FontSize=S.Label; a(j).YLabel.FontSize=S.Label; end
 exportfig(f,a,out,mirror,'fig04',S,7.8);
 % FIG 5: paired changes in no-bait models; bait order parameters separately.
 D=loadtable(inp,'paired_bias_reductions.csv'); B=loadtable(inp,'stage2_parameter_intervals.csv');
@@ -77,7 +80,9 @@ for k=1:3
 end
 xlim(a(2),[.6 3.55]);xticks(a(2),1:3);xticklabels(a(2),mlabels);set(a(2),'TickLabelInterpreter','tex');ylim(a(2),[.05 .8]);ylabel(a(2),'Cell-averaged proportion / index');
 lg=legend(a(2),hh,{'Static','Static (2\times)','History','Empirical'},'Orientation','horizontal','Box','off','FontSize',8,'Interpreter','tex','AutoUpdate','off');
-placelegend(lg,.72,.975);set(a(2),'Position',[.65 .20 .32 .64]);
+set(a(2),'Position',[.65 .20 .32 .64]);
+for j=1:numel(a), a(j).XLabel.FontSize=S.Label; a(j).YLabel.FontSize=S.Label; end
+legendband(a,lg,.50);
 exportfig(f,a,out,mirror,'fig06',S,8.5);
 % Supplementary recovery control: paired fixed-vs-free gain scatter.
 T=G(G.Scenario=="StaticHigh",:);assert(height(T)==100 && all(T.FixedAccepted==1));
@@ -110,16 +115,42 @@ plot(a,[l u],[y y],'-','Color',col,'LineWidth',S.Line,'HandleVisibility','off');
 plot(a,[l l],y+[-.065 .065],'-','Color',col,'LineWidth',S.Line,'HandleVisibility','off');plot(a,[u u],y+[-.065 .065],'-','Color',col,'LineWidth',S.Line,'HandleVisibility','off');
 plot(a,v,y,'o','Color',col,'MarkerFaceColor',col,'MarkerSize',S.Marker);
 end
-function placelegend(lg,cx,top)
-lg.Units='normalized';drawnow;p=lg.Position;p(1)=max(.015,min(.985-p(3),cx-p(3)/2));p(2)=top-p(4);lg.Position=p;
+function legendband(ax,lg,centerX)
+% Shared legend below both panels, clear of tick and axis labels.
+lg.Units='normalized';
+for k=1:numel(ax), ax(k).Units='normalized'; end
+drawnow;
+p=lg.Position;
+p(1)=max(.015,min(centerX-p(3)/2,.985-p(3)));
+p(2)=.025;
+lg.Position=p;
+drawnow;
+% Account for the deepest x-axis decoration on either panel.
+inset=0;
+for k=1:numel(ax)
+    ti=ax(k).TightInset;
+    inset=max(inset,ti(2));
 end
+bottom=max(.22,p(2)+p(4)+inset+.025);
+for k=1:numel(ax)
+    q=ax(k).Position;
+    top=q(2)+q(4);
+    q(2)=bottom;
+    q(4)=top-bottom;
+    assert(q(4)>0,'Insufficient vertical space for bottom legend.');
+    ax(k).Position=q;
+end
+drawnow;
+lg.Position=p;
+end
+
 function exportfig(f,a,out,mirror,name,S,heightcm,widthcm,panels)
 if nargin<9,widthcm=17.4;end
 if nargin<10,panels=true;end
 for j=1:numel(a)
     a(j).XLabel.FontSize=S.Label;a(j).YLabel.FontSize=S.Label;
     if panels
-        p=a(j).Position;annotation(f,'textbox',[p(1)-.055 p(2)+p(4)+.025 .04 .05],'String',char('A'+j-1),'FontName',S.Font,'FontSize',S.Panel,'FontWeight','bold','LineStyle','none','Margin',0);
+        p=a(j).Position;annotation(f,'textbox',[p(1)-.055 p(2)+p(4)+.025 .04 .05],'String',char('a'+j-1),'FontName',S.Font,'FontSize',S.Panel,'FontWeight','bold','LineStyle','none','Margin',0);
     end
 end
 drawnow;set(f,'PaperUnits','centimeters','PaperSize',[widthcm heightcm],'PaperPosition',[0 0 widthcm heightcm],'PaperPositionMode','manual');
